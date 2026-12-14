@@ -23,7 +23,7 @@ In this sample, 237 of 1,470 employees are recorded as leavers, giving a snapsho
 ## Screenshots
 Add dashboard images to a `screenshots` folder, then link them here:
 
-- [HR Overview](HR-Overview.png)
+- [HR Overview](screenshots/hr-overview.png)
 - [Attrition Analysis](screenshots/attrition-analysis.png)
 - [Workforce Demographics](screenshots/workforce-demographics.png)
 
