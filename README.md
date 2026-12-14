@@ -23,9 +23,9 @@ In this sample, 237 of 1,470 employees are recorded as leavers, giving a snapsho
 ## Screenshots
 Add dashboard images to a `screenshots` folder, then link them here:
 
-- [HR Overview](screenshots/hr-overview.png)
-- [Attrition Analysis](screenshots/attrition-analysis.png)
-- [Workforce Demographics](screenshots/workforce-demographics.png)
+- [HR Overview](screenshots/HR-Overview.png)
+- [Attrition Analysis](screenshots/Attrition-Analysis.png)
+- [Workforce Demographics](screenshots/Workforce-Demographics.png)
 
 ## Limitations
 The dataset is synthetic and has no exit dates or reporting period, so it cannot show turnover trends over time. Findings are descriptive; group differences do not establish causes.
