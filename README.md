@@ -21,11 +21,12 @@ The report includes headcount, leavers, attrition rate, and average tenure, with
 In this sample, 237 of 1,470 employees are recorded as leavers, giving a snapshot attrition proportion of 16.1%. This is not an annual turnover rate.
 
 ## Screenshots
-Add dashboard images to a `screenshots` folder, then link them here:
 
-- [HR-Attrition-Workforce-Analytics](screenshots/HR-Overview.png)
-- [Attrition Analysis](screenshots/Attrition-Analysis.png)
-- [Workforce Demographics](screenshots/Workforce-Demographics.png)
+![HR Overview](screenshots/HR%20Overview.png)
+
+![Attrition Analysis](screenshots/Attrition%20Analysis.png)
+
+![Workforce Demographics](screenshots/Workforce%20Demographics.png)
 
 ## Limitations
 The dataset is synthetic and has no exit dates or reporting period, so it cannot show turnover trends over time. Findings are descriptive; group differences do not establish causes.
