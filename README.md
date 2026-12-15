@@ -13,7 +13,7 @@ An interactive three-page Power BI project exploring employee attrition and work
 Power BI Desktop · Power Query · DAX
 
 ## Dataset
-The project uses the IBM HR Analytics Employee Attrition & Performance sample dataset: 1,470 employee records. [Add the dataset source link.]
+The project uses the IBM HR Analytics Employee Attrition & Performance sample dataset: 1,470 employee records. [https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset?resource=download.]
 
 ## Analysis
 The report includes headcount, leavers, attrition rate, and average tenure, with interactive filters and grouped demographic views.
